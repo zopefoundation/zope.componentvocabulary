@@ -11,68 +11,8 @@
 # FOR A PARTICULAR PURPOSE.
 #
 ##############################################################################
-"""Setup for zope.componentvocabulary package
-"""
-import os
-
 from setuptools import setup
 
 
-def read(*rnames):
-    with open(os.path.join(os.path.dirname(__file__), *rnames)) as f:
-        return f.read()
-
-
-TEST_REQUIRES = [
-    'zope.configuration',
-    'zope.testing',
-    'zope.testrunner >= 6.4',
-]
-
-setup(name='zope.componentvocabulary',
-      version='4.1.dev0',
-      author='Zope Foundation and Contributors',
-      author_email='zope-dev@zope.dev',
-      description='Component vocabularies',
-      long_description=(
-          read('README.rst')
-          + '\n\n' +
-          read('CHANGES.rst')
-      ),
-      keywords="zope component architecture vocabulary",
-      classifiers=[
-          'Development Status :: 5 - Production/Stable',
-          'Environment :: Web Environment',
-          'Intended Audience :: Developers',
-          'License :: OSI Approved :: Zope Public License',
-          'Programming Language :: Python',
-          'Programming Language :: Python :: 3',
-          'Programming Language :: Python :: 3.11',
-          'Programming Language :: Python :: 3.12',
-          'Programming Language :: Python :: 3.13',
-          'Programming Language :: Python :: 3.14',
-          'Programming Language :: Python :: 3.15',
-          'Programming Language :: Python :: Implementation :: CPython',
-          'Programming Language :: Python :: Implementation :: PyPy',
-          'Natural Language :: English',
-          'Operating System :: OS Independent',
-          'Topic :: Internet :: WWW/HTTP',
-          'Framework :: Zope :: 3',
-      ],
-      url='http://github.com/zopefoundation/zope.componentvocabulary',
-      license='ZPL-2.1',
-      python_requires='>=3.11',
-      install_requires=[
-          'setuptools',
-          'zope.component',
-          'zope.i18nmessageid',
-          'zope.interface',
-          'zope.schema',
-          'zope.security',
-      ],
-      extras_require={
-          'test': TEST_REQUIRES,
-      },
-      include_package_data=True,
-      zip_safe=False,
-      )
+# See pyproject.toml for package metadata
+setup()
